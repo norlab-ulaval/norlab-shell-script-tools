@@ -98,17 +98,17 @@ function n2st::set_which_python3_version() {
 
 # =================================================================================================
 # Print to stdout the host 'ARCH\OS' type:
-#  - darwin\arm64
-#  - linux\x86
-#  - linux\arm64
-#  - l4t\arm64
+#  - darwin/arm64
+#  - linux/x86
+#  - linux/arm64
+#  - l4t/arm64
 # with:
 #  - Host OS being one of 'Linux', 'L4T' or 'Darwin'
 #  - Host ARCH being one of 'aarch64', 'arm64' or 'x86_64'
 #
 # Usage:
 #   $ n2st::which_architecture_and_os
-#   linux\arm64
+#   linux/arm64
 #
 # Returns:
 #   1 in case of unsupported processor architecture, 0 otherwise.
@@ -143,10 +143,10 @@ function n2st::which_architecture_and_os() {
 
 # =================================================================================================
 # Check the host 'ARCH\OS' type and set the IMAGE_ARCH_AND_OS environment variable to:
-#  - darwin\arm64
-#  - linux\x86
-#  - linux\arm64
-#  - l4t\arm64
+#  - darwin/arm64
+#  - linux/x86
+#  - linux/arm64
+#  - l4t/arm64
 # depending on which architecture and OS type the script is running:
 #  - Host OS being one of 'Linux', 'L4T' or 'Darwin'
 #  - Host ARCH being one of 'aarch64', 'arm64' or 'x86_64'
@@ -155,7 +155,7 @@ function n2st::which_architecture_and_os() {
 #   $ n2st::set_which_architecture_and_os
 #   do something else...
 #   $ echo "$IMAGE_ARCH_AND_OS"
-#   linux\arm64
+#   linux/arm64
 #
 # Globals:
 #   write 'IMAGE_ARCH_AND_OS'
