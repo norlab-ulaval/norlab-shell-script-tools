@@ -8,6 +8,8 @@
 # ....AI...........................................................................................
 /.junie/scratch.md
 /.junie/iceboxed_plans
+/.junie/ai_artifact/*
+!/.junie/ai_artifact/reports/
 
 # ....Python related...............................................................................
 **/.pytest_cache
