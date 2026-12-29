@@ -30,24 +30,12 @@ Other repositories use it as a git submodule.
 
 - Bleeding edge: `dev`
 - Release: `main`
-- Create a branch only when the user asks for one. Branch from the bleeding-edge branch.
-- Name a branch `<type>-<short-description>-<ISSUE-ID>`, where `<type>` is a Conventional Commits
-  type, e.g. `fix-arch-detection-logic-typo-NMO-840`.
-- Never commit to a release, pre-release or bleeding-edge branch; send changes there through a
-  pull request.
-- Commit only when the user asks. Use a Conventional Commits message with `[ISSUE-ID]` in the
-  subject.
-- `CHANGELOG.md` and `version.txt` are generated from commit messages by `semantic-release`; do
-  not edit them. For a breaking change, use `!` in the commit subject and include a
-  `BREAKING CHANGE:` footer with the migration note.
 
 ## YouTrack
 
 - Project key: `NMO`
 - Execution-start state: `In Progress`
 - Review state: `To Review`
-
-Use these state names exactly and verify that they are permitted by the YouTrack field schema.
 
 ## How to run tests
 
@@ -64,4 +52,3 @@ bash tests/test_execute_tests_template_script.bash
 ```
 
 - Put a new bats file and a new integration test script `test_*.bash` in `tests/`.
-- Do not set a test script in executable mode; run it with `bash`.
